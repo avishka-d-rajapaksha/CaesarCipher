@@ -1,0 +1,124 @@
+/* --- Root and Background --- */
+.root {
+    -fx-font-family: 'System';
+    -fx-background-color: #F4F7FA;
+}
+
+/* --- Title --- */
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2C3E50;
+}
+
+/* --- Control Panel (Top) --- */
+.control-panel {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E0E0E0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 10, 0, 0, 3);
+}
+
+.control-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495E;
+}
+
+.key-field {
+    -fx-font-size: 14px;
+    -fx-prompt-text-fill: #B0B0B0;
+    -fx-background-radius: 5px;
+}
+
+/* --- Main Action Buttons --- */
+.action-button {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0, 0, 2);
+    -fx-cursor: hand;
+}
+.encrypt-button {
+    -fx-background-color: #27AE60; /* Green */
+}
+.encrypt-button:hover {
+    -fx-background-color: #2ECC71;
+}
+.decrypt-button {
+    -fx-background-color: #2980B9; /* Blue */
+}
+.decrypt-button:hover {
+    -fx-background-color: #3498DB;
+}
+.swap-button {
+    -fx-background-color: #8E44AD; /* Purple */
+}
+.swap-button:hover {
+    -fx-background-color: #9B59B6;
+}
+.clear-button {
+    -fx-background-color: #C0392B; /* Red */
+}
+.clear-button:hover {
+    -fx-background-color: #E74C3C;
+}
+
+/* --- Status Label --- */
+.status-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+.status-success {
+    -fx-text-fill: #27AE60; /* Green */
+}
+.status-error {
+    -fx-text-fill: #C0392B; /* Red */
+}
+
+/* --- Text Area Panels --- */
+.text-panel .titled-pane-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495E;
+}
+.text-panel .content {
+    -fx-padding: 0;
+}
+.text-panel .text-area {
+    -fx-font-family: 'Consolas', 'Monospaced';
+    -fx-font-size: 13px;
+    -fx-border-width: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* --- Bottom Info Bar (char count, copy/paste) --- */
+.info-bar {
+    -fx-background-color: #ECF0F1;
+    -fx-border-color: #E0E0E0;
+    -fx-border-width: 1px 0 0 0; /* Top border only */
+}
+.char-count-label {
+    -fx-text-fill: #7F8C8D; /* Gray text */
+    -fx-font-size: 11px;
+}
+.mini-button {
+    -fx-font-size: 10px;
+    -fx-background-color: #BDC3C7;
+    -fx-text-fill: #2C3E50;
+    -fx-background-radius: 3px;
+    -fx-cursor: hand;
+}
+.mini-button:hover {
+    -fx-background-color: #D5D8DC;
+}
+
+/* --- Footer --- */
+.tip-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #7F8C8D;
+}
